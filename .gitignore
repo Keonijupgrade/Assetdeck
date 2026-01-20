@@ -1,0 +1,33 @@
+# Installers
+*.exe
+*.msi
+*.dmg
+*.pkg
+
+# Large files
+*.zip
+*.rar
+*.7z
+
+# Images (keep only small necessary ones)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+
+# Documents (keep only project docs)
+*.docx
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
